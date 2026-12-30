@@ -1,0 +1,480 @@
+{
+ "pes": [
+  {
+   "n": "Waneza",
+   "fn": "Medição, fiscal e faturamento",
+   "ent": "Medição certa e nota emitida no prazo",
+   "atr": "Arquivo de MTR, cobranças e conferências repetidas",
+   "sug": "Remanejar parte das atividades"
+  },
+  {
+   "n": "Gabriel",
+   "fn": "Comercial e contratos",
+   "ent": "Proposta rápida, venda fechada e cliente visitado",
+   "atr": "Cadastros, pastas e digitação",
+   "sug": "Fica no comercial, com menos tarefas administrativas"
+  },
+  {
+   "n": "Marcelo",
+   "fn": "Compras",
+   "ent": "Compra no prazo e com melhor preço",
+   "atr": "Cotação item a item e trabalho manual no Caribe",
+   "sug": "Fica, com melhoria na forma de trabalhar"
+  },
+  {
+   "n": "Marly",
+   "fn": "RH e departamento pessoal",
+   "ent": "Folha certa, documentos e exames em dia",
+   "atr": "Almoço e culto mensal somam 96 h por mês",
+   "sug": "Fica no RH, com redução dessas tarefas"
+  },
+  {
+   "n": "Karla",
+   "fn": "Vendas e pós-venda",
+   "ent": "Mais vendas e cliente satisfeito",
+   "atr": "Pesquisa por telefone e registros repetidos",
+   "sug": "Fica, com melhoria na forma de trabalhar"
+  },
+  {
+   "n": "Marilza",
+   "fn": "Financeiro",
+   "ent": "Pagamentos em dia e inadimplência baixa",
+   "atr": "Cobrança e conciliação registradas duas vezes",
+   "sug": "Fica, com rotinas unificadas"
+  },
+  {
+   "n": "Willian",
+   "fn": "Liderança de fábrica, manutenção e operação",
+   "ent": "Equipe no campo, roteiro cumprido e frota disponível",
+   "atr": "Programação feita cinco vezes",
+   "sug": "Fica; recebe a frota depois de unificar a programação"
+  },
+  {
+   "n": "José",
+   "fn": "Contratos, ativos e controladoria",
+   "ent": "Ativos regularizados, contratos em dia e indicadores",
+   "atr": "48 atividades em 13 setores e 11 ações atrasadas no plano",
+   "sug": "Remanejar o operacional"
+  },
+  {
+   "n": "Jhully",
+   "fn": "Qualidade e produção",
+   "ent": "Processos auditados e ações concluídas no prazo",
+   "atr": "Controles repetidos e apoio ao almoxarifado",
+   "sug": "Remanejar parte antes de receber a Barbosa Mello"
+  },
+  {
+   "n": "Eduardo",
+   "fn": "Almoxarifado",
+   "ent": "Estoque correto e material entregue na hora",
+   "atr": "Anotação em papel",
+   "sug": "Fica; pode receber atividades"
+  },
+  {
+   "n": "Julia",
+   "fn": "Administração da Filial Pará",
+   "ent": "Equipe, ponto e documentos da filial em dia",
+   "atr": "Controle manual da equipe, 4 h por dia",
+   "sug": "Fica; tem tempo para apoiar"
+  },
+  {
+   "n": "Davi",
+   "fn": "Controladoria e orçamento",
+   "ent": "Orçamento, custos e resultados para decisão",
+   "atr": "Informou só 2 atividades",
+   "sug": "Completar o levantamento antes de decidir",
+   "inc": 1
+  }
+ ],
+ "rem": [
+  {
+   "id": "r1",
+   "t": "Emitir e enviar MTR e CDF",
+   "de": "Waneza",
+   "para": "Eduardo",
+   "h": 25.3,
+   "hi": 25.3,
+   "pq": "Tira da Waneza um trabalho de arquivo, que não é medição nem fiscal"
+  },
+  {
+   "id": "r2",
+   "t": "Cobrar do cliente a aprovação das medições",
+   "de": "Waneza",
+   "para": "José",
+   "h": 22,
+   "hi": 22,
+   "pq": "José já acompanha essas pendências todos os dias com ela"
+  },
+  {
+   "id": "r3",
+   "t": "Conferir entregas e devoluções no Checkmob",
+   "de": "Waneza",
+   "para": "José",
+   "h": 16.5,
+   "hi": 8.25,
+   "pq": "Os dois consultam os mesmos registros"
+  },
+  {
+   "id": "r4",
+   "t": "Apoio na expedição da manutenção",
+   "de": "Jhully",
+   "para": "Eduardo",
+   "h": 8,
+   "hi": 8,
+   "pq": "Eduardo já faz parte dessa expedição"
+  },
+  {
+   "id": "r5",
+   "t": "Multas, CRLV, laudos e controle de manutenção da frota",
+   "de": "José",
+   "para": "Willian",
+   "h": 7.1,
+   "hi": 7.1,
+   "pq": "Willian já responde pela manutenção"
+  },
+  {
+   "id": "r6",
+   "t": "Apoio ao almoxarifado",
+   "de": "Jhully",
+   "para": "Eduardo",
+   "h": 6,
+   "hi": 6,
+   "pq": "É função do almoxarife"
+  },
+  {
+   "id": "r7",
+   "t": "Pesquisa de satisfação",
+   "de": "Gabriel",
+   "para": "Karla",
+   "h": 5,
+   "hi": 0,
+   "pq": "Os dois fazem a mesma pesquisa"
+  },
+  {
+   "id": "r8",
+   "t": "Previsão de receitas",
+   "de": "Gabriel",
+   "para": "José",
+   "h": 2,
+   "hi": 0,
+   "pq": "Os dois fazem a mesma previsão"
+  },
+  {
+   "id": "r9",
+   "t": "Sesmat de entrada e saída",
+   "de": "Gabriel",
+   "para": "Willian",
+   "h": 1,
+   "hi": 1,
+   "pq": "Gabriel informou que é trabalho da operação"
+  },
+  {
+   "id": "t1",
+   "t": "Relatório mensal e cálculo de resíduos da Barbosa Mello",
+   "de": "José",
+   "para": "Jhully",
+   "h": 8.4,
+   "hi": 8.4,
+   "pq": "Falta definir o prazo",
+   "ata": 1
+  },
+  {
+   "id": "t2",
+   "t": "Medição da Barbosa Mello",
+   "de": "José",
+   "para": "Waneza",
+   "h": 8,
+   "hi": 8,
+   "pq": "Treinamento em janeiro e fevereiro de 2027. Aliviar a Waneza antes",
+   "ata": 1
+  },
+  {
+   "id": "t3",
+   "t": "Gestão e limpeza da ETE",
+   "de": "José",
+   "para": "Jhully",
+   "h": 1.1,
+   "hi": 1.1,
+   "pq": "Falta definir o prazo",
+   "ata": 1
+  },
+  {
+   "id": "t4",
+   "t": "Controle diário da ETE",
+   "de": "Willian",
+   "para": "Jhully",
+   "h": 4,
+   "hi": 4,
+   "pq": "A ata passa toda a gestão da ETE para a Jhully",
+   "ata": 1
+  },
+  {
+   "id": "t5",
+   "t": "Relatório de operação",
+   "de": "José",
+   "para": "Setores de operação",
+   "h": 7.3,
+   "hi": 7.3,
+   "pq": "Falta definir quem faz. Sugestão: Willian",
+   "ata": 1
+  }
+ ],
+ "mel": [
+  {
+   "id": "i1",
+   "de": "Waneza",
+   "t": "Relatório do Arquivei",
+   "pb": "É feito todos os dias, 1 hora por vez",
+   "sg": "Fazer duas vezes por semana",
+   "h": 14
+  },
+  {
+   "id": "i2",
+   "de": "Waneza",
+   "t": "Lançamento de notas de compra",
+   "pb": "Digitação manual, 3 horas por dia",
+   "sg": "Importar o XML, se o Caribe permitir",
+   "h": 19.8
+  },
+  {
+   "id": "i3",
+   "de": "Gabriel",
+   "t": "Cadastro, pasta do cliente e ordem de serviço",
+   "pb": "Os dados do cliente são digitados várias vezes",
+   "sg": "Formulário único preenchido pelo cliente",
+   "h": 20.2
+  },
+  {
+   "id": "i4",
+   "de": "Gabriel",
+   "t": "Contratos",
+   "pb": "Preenchimento manual, 1 hora por dia",
+   "sg": "Gerar o contrato a partir da proposta",
+   "h": 11
+  },
+  {
+   "id": "i5",
+   "de": "Gabriel",
+   "t": "Retorno das propostas ao cliente",
+   "pb": "Demora mais de 48 horas",
+   "sg": "Lembrete automático no CRM",
+   "h": 11
+  },
+  {
+   "id": "i6",
+   "de": "Karla",
+   "t": "Pesquisa de satisfação",
+   "pb": "Toda por telefone",
+   "sg": "Enviar formulário e ligar só para quem não responder",
+   "h": 10.5
+  },
+  {
+   "id": "i7",
+   "de": "Marcelo",
+   "t": "Cotações",
+   "pb": "Quase 7 horas por dia",
+   "sg": "Tabela de preços para itens repetidos e compras em dias fixos",
+   "h": 44
+  },
+  {
+   "id": "i8",
+   "de": "Marcelo",
+   "t": "Ordem de compra",
+   "pb": "Copia o texto e envia tudo manualmente",
+   "sg": "Pedir ao Caribe texto e envio automáticos",
+   "h": 22
+  },
+  {
+   "id": "i9",
+   "de": "Marly",
+   "t": "Pedido de almoço",
+   "pb": "2 horas por dia",
+   "sg": "Formulário para cada um fazer o próprio pedido",
+   "h": 33
+  },
+  {
+   "id": "i10",
+   "de": "Marly",
+   "t": "Som e decoração do culto mensal",
+   "pb": "50 horas por mês",
+   "sg": "Kit fixo de decoração e um fornecedor de som",
+   "h": 40
+  },
+  {
+   "id": "i11",
+   "de": "Marilza",
+   "t": "Contas a receber e cobrança",
+   "pb": "Mesmas etapas registradas duas vezes",
+   "sg": "Fazer uma rotina só",
+   "h": 22
+  },
+  {
+   "id": "i12",
+   "de": "Willian",
+   "t": "Programação das equipes",
+   "pb": "Feita separada para 5 operações",
+   "sg": "Uma programação única por dia",
+   "h": 44
+  },
+  {
+   "id": "i13",
+   "de": "José",
+   "t": "Acompanhamento de compras e medições",
+   "pb": "Feito todos os dias",
+   "sg": "Reunião curta semanal",
+   "h": 18
+  },
+  {
+   "id": "i14",
+   "de": "José",
+   "t": "Reorganização da gestão de ativos",
+   "pb": "33 horas por mês, sem data para terminar",
+   "sg": "Definir uma data de término",
+   "h": 33
+  },
+  {
+   "id": "i15",
+   "de": "Jhully",
+   "t": "Controles de estoque, ordens de serviço e gastos",
+   "pb": "Repetidos em produção e manutenção",
+   "sg": "Um controle único",
+   "h": 16
+  },
+  {
+   "id": "i16",
+   "de": "Eduardo",
+   "t": "Baixa de materiais e inventário",
+   "pb": "Anota no papel e depois digita",
+   "sg": "Lançar direto no Caribe",
+   "h": 17.5
+  },
+  {
+   "id": "i17",
+   "de": "Julia",
+   "t": "Controle da equipe no Pará",
+   "pb": "4 horas por dia",
+   "sg": "Usar o Checkmob",
+   "h": 22
+  }
+ ],
+ "duv": [
+  {
+   "id": "q1",
+   "t": "Quem responde pela folha de pagamento?",
+   "pq": "Há registro da atividade com a Marly e com o Davi.",
+   "op": [
+    "Marly",
+    "Davi"
+   ]
+  },
+  {
+   "id": "q2",
+   "t": "Quem responde pelo planejamento da fábrica (PCP)?",
+   "pq": "Jhully e Willian informaram essa atividade.",
+   "op": [
+    "Jhully",
+    "Willian"
+   ]
+  },
+  {
+   "id": "q3",
+   "t": "Davi vai completar o levantamento?",
+   "pq": "Ele informou só 2 atividades.",
+   "op": [
+    "Sim",
+    "Não"
+   ]
+  }
+ ],
+ "atas": [
+  {
+   "id": "jose20261210",
+   "titulo": "Reunião - Projeto de Eficiência Administrativa - José",
+   "data": "2026-12-10",
+   "participantes": "Gilmar, Davi e José",
+   "local": "",
+   "objetivo": "Definir a transição das atividades do José na Barbosa Melo, com responsáveis e prazos.",
+   "criadoEm": 1796922100000,
+   "deliberacoes": [
+    {
+     "id": "d1",
+     "assunto": "Atividades do José na Barbosa Melo",
+     "deliberacao": "Transferir as atividades do José dentro da Barbosa Melo para a Jhully",
+     "responsavel": "Jhully",
+     "prazo": "A definir",
+     "status": "Pendente"
+    },
+    {
+     "id": "d2",
+     "assunto": "Medição da Barbosa Melo",
+     "deliberacao": "José vai treinar a Waneza em janeiro e fevereiro de 2027 para passar a medição da Barbosa Melo para ela",
+     "responsavel": "José / Waneza",
+     "prazo": "Jan–fev/2027",
+     "status": "Pendente"
+    },
+    {
+     "id": "d3",
+     "assunto": "Limpeza da ETE",
+     "deliberacao": "Transferir para a Jhully a responsabilidade pela limpeza da ETE",
+     "responsavel": "Jhully",
+     "prazo": "A definir",
+     "status": "Pendente"
+    },
+    {
+     "id": "d4",
+     "assunto": "Relatório de operação",
+     "deliberacao": "Passar o relatório de operação para a própria operação, dentro de cada setor de operação",
+     "responsavel": "Setores de operação",
+     "prazo": "A definir",
+     "status": "Pendente"
+    },
+    {
+     "id": "d5",
+     "assunto": "Gestão da ETE",
+     "deliberacao": "Passar toda a gestão da ETE para a Jhully",
+     "responsavel": "Jhully",
+     "prazo": "A definir",
+     "status": "Pendente"
+    }
+   ],
+   "acoes": [
+    {
+     "id": "a1",
+     "acao": "Levantar a lista das atividades do José na Barbosa Melo",
+     "responsavel": "José",
+     "prazo": "",
+     "feito": false
+    },
+    {
+     "id": "a2",
+     "acao": "Fazer a passagem das atividades para a Jhully",
+     "responsavel": "José / Jhully",
+     "prazo": "",
+     "feito": false
+    },
+    {
+     "id": "a3",
+     "acao": "José treinar a Waneza na medição da Barbosa Melo",
+     "responsavel": "José / Waneza",
+     "prazo": "Jan–fev/2027",
+     "feito": false
+    },
+    {
+     "id": "a4",
+     "acao": "Waneza assumir a medição da Barbosa Melo após o treinamento",
+     "responsavel": "Waneza",
+     "prazo": "",
+     "feito": false
+    },
+    {
+     "id": "a5",
+     "acao": "Transferir para a Jhully a rotina de limpeza da ETE",
+     "responsavel": "Jhully",
+     "prazo": "",
+     "feito": false
+    }
+   ],
+   "anotacoes": []
+  }
+ ]
+}
